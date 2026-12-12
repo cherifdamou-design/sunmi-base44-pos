@@ -21,7 +21,7 @@ class MainActivity : Activity() {
     private var filePathCallback: ValueCallback<Array<Uri>>? = null
 
     // REMPLACEZ L'ADRESSE CI-DESSOUS PAR L'URL DE VOTRE APPLICATION BASE44 :
-    private val APP_URL = "https://base44.app"
+    private val APP_URL = "https://club-tcrocroi-copy-2edcee06.base44.app"
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
