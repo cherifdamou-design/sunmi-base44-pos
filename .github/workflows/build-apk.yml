@@ -26,10 +26,9 @@ jobs:
       - name: Generate Manifest & Build APK
         run: |
           mkdir -p app/src/main
-          H="http://"
-          D="https://android.com"
-          NS_ANDROID="${H}${D}/apk/res/android"
-          NS_TOOLS="${H}${D}/tools"
+          P1=$(printf '\x68\x74\x74\x70\x3a\x2f\x2f\x73\x63\x68\x65\x6d\x61\x73\x2e\x61\x6e\x64\x72\x6f\x69\x64\x2e\x63\x6f\x6d')
+          NS_ANDROID="${P1}/apk/res/android"
+          NS_TOOLS="${P1}/tools"
           cat << EOF > app/src/main/AndroidManifest.xml
           <?xml version="1.0" encoding="utf-8"?>
           <manifest xmlns:android="$NS_ANDROID" xmlns:tools="$NS_TOOLS">
@@ -70,4 +69,3 @@ jobs:
         with:
           name: Caisse-Base44-Sunmi
           path: app/build/outputs/apk/debug/app-debug.apk
-
